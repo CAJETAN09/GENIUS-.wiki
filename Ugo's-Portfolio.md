@@ -6,4 +6,4 @@ here is my documentation
 --- | 
 
 
-![bird pic](https://github.com/CAJETAN09/GENIUS-#:~:text=RedcrestedTuraco.jpg)
+[bird pic](https://github.com/CAJETAN09/GENIUS-#:~:text=RedcrestedTuraco.jpg)
