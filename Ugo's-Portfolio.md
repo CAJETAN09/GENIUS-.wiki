@@ -5,4 +5,3 @@ here is my documentation
 | column1 | 
 --- | 
 
-![new bird](RedcrestedTuraco.jpg)
