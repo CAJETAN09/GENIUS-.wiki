@@ -1,1 +1,4 @@
-Welcome to the GENIUS- wiki!
+# Technical writing
+## sub title
+here is my documentation 
+
