@@ -1,4 +1,15 @@
-# Technical writing
+# Table of contents
+
+
+1.[My Topic Title](#My-Topic-Title)
+
+2.[My Topic Subtitle](#My-Topic-Subtitle)
+
+
+
+
+***
+
 ## sub title
 here is my documentation 
 
@@ -12,3 +23,4 @@ here is my documentation
 ![bird](https://github.com/CAJETAN09/GENIUS-/blob/main/RedcrestedTuraco.jpg)
 [chrisuwefoh@gmail.com](mailtochrisuwefoh@gmail.com)
 [chrisuwefoh@yahoo.com](mailtochrisuwefoh@yahoo.com)
+
